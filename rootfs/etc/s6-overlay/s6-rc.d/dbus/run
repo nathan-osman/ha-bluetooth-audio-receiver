@@ -1,0 +1,9 @@
+#!/command/with-contenv bashio
+
+bashio::log.info "Starting dbus..."
+
+# Ensure the socket directory exists
+mkdir -p /var/run/dbus
+
+# Run the daemon
+dbus-daemon --nofork --system --nopidfile

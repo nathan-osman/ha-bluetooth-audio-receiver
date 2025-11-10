@@ -1,0 +1,9 @@
+#!/command/with-contenv bashio
+
+bashio::log.info "Starting pulseaudio..."
+
+exec pulseaudio \
+  --system \
+  --disallow-exit \
+  --disallow-module-loading=false \
+  --log-target=stderr

@@ -1,0 +1,9 @@
+#!/command/with-contenv bashio
+
+# Check for dbus startup
+dbus-send \
+  --system \
+  --type=method_call \
+  --dest=org.freedesktop.DBus \
+  /org/freedesktop/DBus \
+  org.freedesktop.DBus.ListNames

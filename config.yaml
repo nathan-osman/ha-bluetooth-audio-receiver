@@ -1,0 +1,16 @@
+name: "Bluetooth Audio Receiver"
+description: "Receive Bluetooth A2DP audio and pipe it to Snapcast"
+version: "1.0.0"
+slug: "bluetooth_audio_receiver"
+init: false
+arch:
+  - amd64
+privileged:
+  - IPC_LOCK
+  - NET_ADMIN
+options:
+  device_name: "HomeAssistant"
+  discoverable: true
+schema:
+  device_name: str
+  discoverable: bool
